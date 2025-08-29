@@ -12,5 +12,6 @@ namespace Auth
                 .ConfigureWebHostDefaults(webBuilder => {
                     webBuilder.UseStartup<Startup>();
                 });
+
     }
 }
